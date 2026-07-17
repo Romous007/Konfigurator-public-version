@@ -57,8 +57,6 @@ async function nactiDataZJsonBin(apiKey) {
         console.log("Úspěšně stažená data:", data.record);
         alert("Data úspěšně synchronizována!");
         
-        // Sem pak v dalším kroku naprogramujeme zobrazení dat na obrazovku!
-        
     } catch (error) {
         console.error("Chyba při stahování:", error);
         alert("Chyba při stahování dat. Zkontroluj konzoli.");
@@ -68,7 +66,6 @@ async function nactiDataZJsonBin(apiKey) {
 document.getElementById('btn-sync').addEventListener('click', () => {
     const key = getMasterKey();
     if (key) {
-        // Pokud klíč máme, rovnou spustíme stahování dat
         nactiDataZJsonBin(key);
     }
 });
