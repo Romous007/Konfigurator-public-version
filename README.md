@@ -1,0 +1,1 @@
+# Konfigurator-public-version
