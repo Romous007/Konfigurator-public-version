@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Spine Keeper</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Knihovna pro bezpečné dešifrování klíče přímo v prohlížeči -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Spine Keeper</h1>
+            <div id="status-dot" class="dot-red" title="Odpojeno"></div>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Vítej v aplikaci</h2>
+                <p>Pro synchronizaci dat je nutné poprvé zadat dešifrovací heslo.</p>
+                <button id="btn-sync" class="btn">Synchronizovat data</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
